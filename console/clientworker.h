@@ -1,0 +1,4 @@
+#ifndef CLIENTWORKER_H
+#define CLIENTWORKER_H
+
+#endif // CLIENTWORKER_H

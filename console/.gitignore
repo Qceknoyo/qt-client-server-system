@@ -1,0 +1,100 @@
+# =========================
+# OS / System files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Build directories
+# =========================
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+obj/
+
+# =========================
+# Compiled binaries
+# =========================
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# =========================
+# Qt Creator
+# =========================
+*.user
+*.user.*
+*.pro.user
+*.qmake.stash
+*.qmlc
+*.qmlcache
+
+# =========================
+# CMake
+# =========================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# =========================
+# Visual Studio / MSVC
+# =========================
+.vs/
+*.vcxproj*
+*.sln
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.log
+*.exp
+*.pch
+
+# =========================
+# GCC / Clang
+# =========================
+*.o
+*.out
+
+# =========================
+# Qt build artifacts
+# =========================
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# =========================
+# Temporary / cache
+# =========================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Test output
+# =========================
+test_results/
+coverage/
+
+# =========================
+# IDE configs (optional)
+# =========================
+.idea/
+.vscode/
+*.code-workspace
